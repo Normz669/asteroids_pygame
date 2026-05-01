@@ -1,2 +1,3 @@
 logger.py
 game_state.jsonl
+game_events.jsonl
